@@ -3,7 +3,7 @@
  * Plugin Name: WooCommerce UET Tracking
  * Description: Add Bing UET base code, Add to Cart and Purchase tracking for WooCommerce.
  * Version: 1.0.0
- * Author: Your Name
+ * Author: sveinjoe<sveinjoe@gmail.com>
  */
 
 if (!defined('ABSPATH')) exit;
